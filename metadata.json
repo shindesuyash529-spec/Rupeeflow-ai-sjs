@@ -1,0 +1,7 @@
+{
+  "name": "RupeeFlow - Personal Finance & Wealth Dashboard",
+  "description": "A premium personal finance, budget planner, expense tracker, and wealth intelligence dashboard tailored for Indian users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
